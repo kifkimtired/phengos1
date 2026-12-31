@@ -4,3 +4,4 @@ tmm
 pandas
 streamlit
 pillow
+scattnlay
